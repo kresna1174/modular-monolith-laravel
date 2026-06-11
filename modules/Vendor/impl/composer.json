@@ -1,0 +1,22 @@
+{
+    "name": "procurement/vendor-impl",
+    "description": "Implementation of Vendor Module",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "procurement/vendor-client": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Vendor\\Impl\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\Vendor\\Impl\\Providers\\VendorServiceProvider"
+            ]
+        }
+    }
+}

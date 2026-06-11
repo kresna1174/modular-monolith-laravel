@@ -1,0 +1,14 @@
+{
+    "name": "procurement/procurement-client",
+    "description": "Client contracts and DTOs for Procurement Module",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Modules\\Procurement\\Client\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.2"
+    }
+}

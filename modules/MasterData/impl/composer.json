@@ -1,0 +1,22 @@
+{
+    "name": "procurement/master-data-impl",
+    "description": "Implementation of Master Data Module",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "procurement/master-data-client": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\MasterData\\Impl\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\MasterData\\Impl\\Providers\\MasterDataServiceProvider"
+            ]
+        }
+    }
+}

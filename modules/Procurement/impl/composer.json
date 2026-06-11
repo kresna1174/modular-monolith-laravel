@@ -1,0 +1,25 @@
+{
+    "name": "procurement/procurement-impl",
+    "description": "Implementation of Procurement Module",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "procurement/procurement-client": "*",
+        "procurement/vendor-client": "*",
+        "procurement/commodity-client": "*",
+        "procurement/master-data-client": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Procurement\\Impl\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\Procurement\\Impl\\Providers\\ProcurementServiceProvider"
+            ]
+        }
+    }
+}

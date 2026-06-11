@@ -1,0 +1,14 @@
+{
+    "name": "procurement/master-data-client",
+    "description": "Client contracts and DTOs for Master Data Module",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Modules\\MasterData\\Client\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.2"
+    }
+}

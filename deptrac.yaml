@@ -1,0 +1,56 @@
+deptrac:
+  paths:
+    - ./modules
+
+  layers:
+    # Clients (Contracts & Interfaces)
+    - name: MasterDataClient
+      collectors:
+        - type: directory
+          regex: modules/MasterData/client/.*
+    - name: VendorClient
+      collectors:
+        - type: directory
+          regex: modules/Vendor/client/.*
+    - name: CommodityClient
+      collectors:
+        - type: directory
+          regex: modules/Commodity/client/.*
+    - name: ProcurementClient
+      collectors:
+        - type: directory
+          regex: modules/Procurement/client/.*
+
+    # Implementations (Concrete Logic)
+    - name: MasterDataImpl
+      collectors:
+        - type: directory
+          regex: modules/MasterData/impl/.*
+    - name: VendorImpl
+      collectors:
+        - type: directory
+          regex: modules/Vendor/impl/.*
+    - name: CommodityImpl
+      collectors:
+        - type: directory
+          regex: modules/Commodity/impl/.*
+    - name: ProcurementImpl
+      collectors:
+        - type: directory
+          regex: modules/Procurement/impl/.*
+
+  ruleset:
+    ProcurementImpl:
+      - ProcurementClient
+      - VendorClient
+      - CommodityClient
+      - MasterDataClient
+
+    VendorImpl:
+      - VendorClient
+
+    CommodityImpl:
+      - CommodityClient
+
+    MasterDataImpl:
+      - MasterDataClient
