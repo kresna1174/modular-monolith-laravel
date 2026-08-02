@@ -1,10 +1,10 @@
 <?php
 
+use App\Http\Middleware\VerifyApiToken;
 use Illuminate\Support\Facades\Route;
-use Modules\Vendor\Impl\Http\Controllers\VendorController;
 
-Route::prefix('api/vendors')->group(function () {
-    Route::get('/', [VendorController::class, 'index']);
-    Route::post('/', [VendorController::class, 'store']);
-    Route::get('/{id}', [VendorController::class, 'show']);
+Route::middleware(VerifyApiToken::class)->prefix('api')->group(function () {
+    require_once('vendor.php');
 });
+
+?>

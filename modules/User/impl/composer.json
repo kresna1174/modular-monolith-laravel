@@ -1,0 +1,22 @@
+{
+    "name": "procurement/user-impl",
+    "description": "Implementation of User Module",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "procurement/user-client": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\User\\Impl\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\User\\Impl\\Providers\\UserServiceProvider"
+            ]
+        }
+    }
+}

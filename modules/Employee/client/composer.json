@@ -1,0 +1,14 @@
+{
+    "name": "procurement/employee-client",
+    "description": "Client Interface of Employee Module",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Employee\\Client\\": "src/"
+        }
+    }
+}

@@ -8,49 +8,85 @@ deptrac:
       collectors:
         - type: directory
           regex: modules/MasterData/client/.*
+    - name: AuthClient
+      collectors:
+        - type: directory
+          regex: modules/Auth/client/.*
+    - name: EmployeeClient
+      collectors:
+        - type: directory
+          regex: modules/Employee/client/.*
+    - name: UserClient
+      collectors:
+        - type: directory
+          regex: modules/User/client/.*
+    - name: RbacClient
+      collectors:
+        - type: directory
+          regex: modules/Rbac/client/.*
+    - name: ApprovalClient
+      collectors:
+        - type: directory
+          regex: modules/Approval/client/.*
     - name: VendorClient
       collectors:
         - type: directory
           regex: modules/Vendor/client/.*
-    - name: CommodityClient
-      collectors:
-        - type: directory
-          regex: modules/Commodity/client/.*
-    - name: ProcurementClient
-      collectors:
-        - type: directory
-          regex: modules/Procurement/client/.*
 
     # Implementations (Concrete Logic)
     - name: MasterDataImpl
       collectors:
         - type: directory
           regex: modules/MasterData/impl/.*
+    - name: AuthImpl
+      collectors:
+        - type: directory
+          regex: modules/Auth/impl/.*
+    - name: EmployeeImpl
+      collectors:
+        - type: directory
+          regex: modules/Employee/impl/.*
+    - name: UserImpl
+      collectors:
+        - type: directory
+          regex: modules/User/impl/.*
+    - name: RbacImpl
+      collectors:
+        - type: directory
+          regex: modules/Rbac/impl/.*
+    - name: ApprovalImpl
+      collectors:
+        - type: directory
+          regex: modules/Approval/impl/.*
     - name: VendorImpl
       collectors:
         - type: directory
           regex: modules/Vendor/impl/.*
-    - name: CommodityImpl
-      collectors:
-        - type: directory
-          regex: modules/Commodity/impl/.*
-    - name: ProcurementImpl
-      collectors:
-        - type: directory
-          regex: modules/Procurement/impl/.*
 
   ruleset:
-    ProcurementImpl:
-      - ProcurementClient
-      - VendorClient
-      - CommodityClient
+    EmployeeImpl:
+      - EmployeeClient
       - MasterDataClient
+      - UserClient
 
-    VendorImpl:
-      - VendorClient
+    UserImpl:
+      - UserClient
 
-    CommodityImpl:
-      - CommodityClient
+    AuthImpl:
+      - AuthClient
+      - UserClient
 
     MasterDataImpl:
       - MasterDataClient
+
+    RbacImpl:
+      - RbacClient
+      - EmployeeClient
+
+    ApprovalImpl:
+      - ApprovalClient
+      - EmployeeClient
+
+    VendorImpl:
+      - VendorClient
+      - ApprovalClient

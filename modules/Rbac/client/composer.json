@@ -1,0 +1,14 @@
+{
+    "name": "procurement/rbac-client",
+    "description": "Client Interface of RBAC Module",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Rbac\\Client\\": "src/"
+        }
+    }
+}

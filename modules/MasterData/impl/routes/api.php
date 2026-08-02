@@ -1,10 +1,15 @@
 <?php
 
+use App\Http\Middleware\VerifyApiToken;
 use Illuminate\Support\Facades\Route;
-use Modules\MasterData\Impl\Http\Controllers\DepartmentController;
 
-Route::prefix('api/master-data')->group(function () {
-    Route::get('/departments', [DepartmentController::class, 'index']);
-    Route::post('/departments', [DepartmentController::class, 'store']);
-    Route::get('/departments/{id}', [DepartmentController::class, 'show']);
+
+Route::middleware(VerifyApiToken::class)->prefix('api')->group(function () {
+    require_once('department.php');
+    require_once('position.php');
+    require_once('division.php');
+    require_once('role.php');
+    require_once('business-location.php');
 });
+
+?>

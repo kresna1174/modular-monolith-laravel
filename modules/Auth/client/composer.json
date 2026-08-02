@@ -1,0 +1,14 @@
+{
+    "name": "procurement/auth-client",
+    "description": "Client contracts and DTOs for Auth Module",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Modules\\Auth\\Client\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.2"
+    }
+}

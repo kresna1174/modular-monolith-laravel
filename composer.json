@@ -18,10 +18,15 @@
         "php": "^8.2",
         "laravel/framework": "^12.0",
         "laravel/tinker": "^2.10.1",
+        "procurement/auth-impl": "*",
         "procurement/master-data-impl": "*",
+        "procurement/employee-impl": "*",
+        "procurement/user-impl": "*",
+        "procurement/rbac-impl": "*",
+        "procurement/approval-impl": "*",
         "procurement/vendor-impl": "*",
-        "procurement/commodity-impl": "*",
-        "procurement/procurement-impl": "*"
+        "scalar/laravel": "^0.2.1",
+        "firebase/php-jwt": "^6.0"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
@@ -35,6 +40,7 @@
     },
     "autoload": {
         "psr-4": {
+            "Core\\": "core/",
             "App\\": "app/",
             "Database\\Factories\\": "database/factories/",
             "Database\\Seeders\\": "database/seeders/"

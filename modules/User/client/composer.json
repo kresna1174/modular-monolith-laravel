@@ -1,0 +1,14 @@
+{
+    "name": "procurement/user-client",
+    "description": "Client Interface of User Module",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\User\\Client\\": "src/"
+        }
+    }
+}

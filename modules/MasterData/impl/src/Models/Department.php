@@ -6,9 +6,19 @@ use Illuminate\Database\Eloquent\Model;
 
 class Department extends Model
 {
-    protected $fillable = ['name', 'code', 'is_active'];
-
-    protected $casts = [
-        'is_active' => 'boolean',
+    protected $table = 'departments';
+    protected $primaryKey = 'id';
+    protected $fillable = [
+        'uuid',
+        'name',
+        'code',
+        'description',
+        'is_active',
+        'created_by',
+        'updated_by',
     ];
+
+    public $timestamps = true;
 }
+
+?>

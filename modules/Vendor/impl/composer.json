@@ -5,11 +5,13 @@
     "license": "MIT",
     "require": {
         "php": "^8.2",
-        "procurement/vendor-client": "*"
+        "procurement/vendor-client": "*",
+        "procurement/approval-client": "*"
     },
     "autoload": {
         "psr-4": {
-            "Modules\\Vendor\\Impl\\": "src/"
+            "Modules\\Vendor\\Impl\\": "src/",
+            "Modules\\Vendor\\Impl\\Database\\Seeders\\": "database/seeders/"
         }
     },
     "extra": {

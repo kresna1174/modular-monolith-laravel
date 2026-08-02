@@ -1,0 +1,24 @@
+{
+    "name": "procurement/rbac-impl",
+    "description": "Implementation of RBAC Module",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "procurement/rbac-client": "*",
+        "procurement/employee-client": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Rbac\\Impl\\": "src/",
+            "Modules\\Rbac\\Impl\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\Rbac\\Impl\\Providers\\RbacServiceProvider"
+            ]
+        }
+    }
+}

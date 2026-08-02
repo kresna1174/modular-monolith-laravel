@@ -1,0 +1,22 @@
+{
+    "name": "procurement/auth-impl",
+    "description": "Implementation of Auth Module",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "procurement/auth-client": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Auth\\Impl\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\Auth\\Impl\\Providers\\AuthServiceProvider"
+            ]
+        }
+    }
+}

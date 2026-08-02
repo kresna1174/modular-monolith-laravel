@@ -1,0 +1,25 @@
+{
+    "name": "procurement/employee-impl",
+    "description": "Implementation of Employee Module",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "procurement/employee-client": "*",
+        "procurement/master-data-client": "*",
+        "procurement/user-client": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Employee\\Impl\\": "src/",
+            "Modules\\Employee\\Impl\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\Employee\\Impl\\Providers\\EmployeeServiceProvider"
+            ]
+        }
+    }
+}
